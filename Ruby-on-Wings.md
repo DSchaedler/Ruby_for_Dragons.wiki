@@ -1,3 +1,7 @@
+_By Kniknoo_
+
+***
+
 Def
 Array
 Variable
