@@ -1,3 +1,7 @@
+_By Pineapple_
+
+***
+
 - Ruby is strongly-typed (not stringly-typed, like JavaScript), but you don't need to explicitly state a type
 - You can use `.class` to find out what type you actually have
 
@@ -125,5 +129,3 @@ Comparisons to arrays:
 - '.size' exists (and `.length` might also exist as an alias)
 
 - `.merge` is useful. `newhash = hash1.merge(hash2)` will have hash2's values overrule hash1 where keys match (`.merge!` exists to over_write_ if needed)
-
-_By Pineapple_
