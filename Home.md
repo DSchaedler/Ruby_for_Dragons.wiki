@@ -31,4 +31,4 @@ The DragonRuby community is amazingly helpful and friendly, and the community di
 
 This wiki is a consolidation of the community coming together to organize those cheat sheets and libraries into one, easy to navigate location.
 
-The "Ruby for Dragons" page was originally contributed by Kniknoo, and does an excellent job onboarding new Dragonriders. Other contributions are credited above each page/code block.
+The "Ruby on Wings" page was originally contributed by Kniknoo, and does an excellent job onboarding new Dragonriders. Other contributions are credited above each page/code block.
