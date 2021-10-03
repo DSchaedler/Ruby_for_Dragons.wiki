@@ -8,6 +8,9 @@
 ## Lines
 `args.outputs.lines << [x, y, x2, y2]`
 
+## Primitives
+`args.outputs.primitives <<[x, y, width, height].solid!`
+
 ## Solids
 `args.outputs.solids << [x, y, width, height]`
 
