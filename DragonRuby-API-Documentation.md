@@ -1,3 +1,62 @@
+# Inputs
+
+## Controller
+
+## Keyboard
+
+## Mouse
+
+### Mouse Location
+
+`args.inputs.mouse.inside_circle? [circle_center_x, circle_center_y], radius`
+
+`args.inputs.mouse.inside_rect? [x, y, width, height]`
+
+`args.inputs.mouse.moved`
+
+`args.inputs.mouse.x`
+
+`args.inputs.mouse.y`
+
+### Mouse Buttons
+`args.inputs.mouse.bits`
+
+`args.inputs.mouse.button_left`
+
+`args.inputs.mouse.button_middle`
+
+`args.inputs.mouse.button_right`
+
+`args.inputs.mouse.click`
+
+`args.inputs.mouse.click.inside_circle? [circle_center_x, circle_center_y], radius`
+
+`args.inputs.mouse.click.inside_rect? [x, y, width, height]`
+
+`args.inputs.mouse.down`
+
+`args.inputs.mouse.down.inside_circle? [circle_center_x, circle_center_y], radius`
+
+`args.inputs.mouse.down.inside_rect? [x, y, width, height]`
+
+`args.inputs.mouse.previous_click`
+
+`args.inputs.mouse.previous_click.inside_circle? [circle_center_x, circle_center_y], radius`
+
+`args.inputs.mouse.previous_click.inside_rect? [x, y, width, height]`
+
+`args.inputs.mouse.up`
+
+`args.inputs.mouse.up.inside_circle? [circle_center_x, circle_center_y], radius`
+
+`args.inputs.mouse.up.inside_rect? [x, y, width, height]`
+
+`args.inputs.mouse.wheel`
+
+`args.inputs.mouse.wheel.x`
+
+`args.inputs.mouse.wheel.y`
+
 # Outputs
 ## Borders
 `args.outputs.borders << [x, y, width, height]`
@@ -19,48 +78,3 @@
 
 ## Sprites
 `args.outputs.sprites << [x, y, width, height, 'path/sprite.png']`
-
-# Inputs
-
-## Controller
-
-## Keyboard
-
-## Mouse
-
-### Mouse Location
-
-`args.inputs.mouse.inside_rect? [x, y, width, height]`
-
-`args.inputs.mouse.inside_circle? [circle_center_x, circle_center_y], radius`
-
-`args.inputs.mouse.moved`
-
-`args.inputs.mouse.x`
-
-`args.inputs.mouse.y`
-
-### Mouse Buttons
-`args.inputs.mouse.bits`
-
-`args.inputs.mouse.button_left`
-
-`args.inputs.mouse.button_middle`
-
-`args.inputs.mouse.button_right`
-
-`args.inputs.mouse.click`
-
-`args.inputs.mouse.down`
-
-`args.inputs.mouse.previous_click`
-
-`args.inputs.mouse.up`
-
-`args.inputs.mouse.wheel`
-
-`args.inputs.mouse.wheel.x`
-
-`args.inputs.mouse.wheel.y`
-
-# Methods
