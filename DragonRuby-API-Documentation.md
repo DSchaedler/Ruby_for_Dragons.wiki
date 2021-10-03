@@ -16,8 +16,8 @@
 `right` - →  
 `up` - ↑  
 `down` - ↓  
-`pageup` - page up  
-`pagedown` - page down  
+`pageup` - Page Up  
+`pagedown` - Page Down  
 
 ### Character Keys
 `exclamation_point` - \!  
@@ -43,7 +43,7 @@
 `semicolon` - ;  
 `equal_sign` - =  
 `hyphen` - -  
-`space` -    
+`space` - ⎵  
 `dollar_sign` - $  
 `double_quotation_mark` - "  
 `single_quotation_mark` - '  
@@ -89,7 +89,7 @@
 `carat` - ^  
 `ampersand` - &  
 `superscript_two` - ²  
-`circumflex`  
+`circumflex` - ˆ  
 `question_mark` - ?  
 `section_sign` - §  
 `ordinal_indicator` - º  
@@ -98,7 +98,7 @@
 `left_right` - Returns `-1` for `left`, `1` for `right`, or `0` for neither.  
 `up_down` - Returns `-1` for `down`, `1` for `up`, or `0` for neither.  
 `ctrl_KEY` - Dynamic method, eg `args.inputs.keyboard.ctrl_a`.  
-`directional_vector` - Returns a normal vector `[x, y]`, or `nil`. Possible values for `x` and `y` are `0`, `1`, `-1`, `0.707`, `-0.707`. `0,707` is used when a diagonal direction is input
+`directional_vector` - Returns a normal vector `[x, y]`, or `nil`. Possible values for `x` and `y` are `0`, `1`, `-1`, `0.707`, `-0.707`. `0,707` is used when a diagonal direction is input.  
 `truthy_keys` - Returns a collection of Symbols that represent all keys that are in the pressed or held state.     
 `char` - **Not Defined**   
 
