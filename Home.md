@@ -24,7 +24,7 @@ Do not submit copyrighted information, files, or documents to this wiki. This in
 * New contributions should be added as headers under existing pages, if possible.
 * Contributions should be in English.
 * Code should not require external assets, like sprites, sound files, or data, unless the sample is demonstrating those features.
-* The Simplest possible approach should be shown to achieve the desired result. Simplest does not mean most efficient or shortest.
+* The simplest possible approach should be shown to achieve the desired result. Simplest does not mean most efficient or shortest.
 
 # About the Wiki
 The DragonRuby community is amazingly helpful and friendly, and the community discord is full of helpful information, projects, and people. However, we are all programmers, and programmers aren't always the best at organizing information. Some of us found that the official documentation was opaque and difficult to navigate. We had all created our own repositories, cheat sheets, and libraries to help us find the information that we use the most.
