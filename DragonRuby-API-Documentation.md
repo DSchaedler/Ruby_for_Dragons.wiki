@@ -57,6 +57,8 @@
 
 `args.inputs.mouse.y`
 
+[Back to Top](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/DragonRuby-API-Documentation)
+
 # Outputs
 ## Borders
 `args.outputs.borders << [x, y, width, height]`
@@ -78,3 +80,5 @@
 
 ## Sprites
 `args.outputs.sprites << [x, y, width, height, 'path/sprite.png']`
+
+[Back to Top](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/DragonRuby-API-Documentation)
