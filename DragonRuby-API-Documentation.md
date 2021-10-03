@@ -4,6 +4,104 @@
 
 ## Keyboard
 
+### Control Keys
+`alt` - Alt / ⌥ Option   
+`meta` - ⊞ Win / ⌘  
+`control` - Ctrl  
+`shift` - Shift  
+`backspace` - Backspace  
+`delete` - Del  
+`escape` - Esc  
+`left` - ←  
+`right` - →  
+`up` - ↑  
+`down` - ↓  
+`pageup` - page up  
+`pagedown` - page down  
+
+### Character Keys
+`exclamation_point` - \!  
+`zero` - 0  
+`one` - 1  
+`two` - 2  
+`three` - 3  
+`four` - 4  
+`five` - 5  
+`six` - 6  
+`seven` - 7  
+`eight` - 8  
+`nine` - 9  
+`enter` - ⏎  
+`tab` - ↹  
+`open_round_brace` - \(  
+`close_round_brace` - \)  
+`open_curly_brace` - \{  
+`close_curly_brace` - \}  
+`open_square_brace` - \[  
+`close_square_brace` - \]  
+`colon` - :  
+`semicolon` - ;  
+`equal_sign` - =  
+`hyphen` - -  
+`space` -    
+`dollar_sign` - $  
+`double_quotation_mark` - "  
+`single_quotation_mark` - '  
+`backtick` - \`  
+`tilde` - ~  
+`period` - \.  
+`comma` - ,  
+`pipe` - |  
+`underscore` - \_  
+`a` - a  
+`b` - b  
+`c` - c  
+`d` - d  
+`e` - e  
+`f` - f  
+`g` - g  
+`h` - h  
+`i` - i  
+`j` - j  
+`k` - k  
+`l` - l  
+`m` - m  
+`n` - n  
+`o` - o  
+`p` - p  
+`q` - q  
+`r` - r  
+`s` - s  
+`t` - t  
+`u` - u  
+`v` - v  
+`w` - w  
+`x` - x  
+`y` - y  
+`z` - z  
+`plus` - \+  
+`at` - @  
+`forward_slash` - \/  
+`back_slash` - \\  
+`asterisk` - \*  
+`less_than` - <  
+`greater_than` - >  
+`carat` - ^  
+`ampersand` - &  
+`superscript_two` - ²  
+`circumflex`  
+`question_mark` - ?  
+`section_sign` - §  
+`ordinal_indicator` - º  
+
+### Special Keys
+`left_right` - Returns `-1` for `left`, `1` for `right`, or `0` for neither.  
+`up_down` - Returns `-1` for `down`, `1` for `up`, or `0` for neither.  
+`ctrl_KEY` - Dynamic method, eg `args.inputs.keyboard.ctrl_a`.  
+`directional_vector` - Returns a normal vector `[x, y]`, or `nil`. Possible values for `x` and `y` are `0`, `1`, `-1`, `0.707`, `-0.707`. `0,707` is used when a diagonal direction is input
+`truthy_keys` - Returns a collection of Symbols that represent all keys that are in the pressed or held state.     
+`char` - **Not Defined**   
+
 ## Mouse
 
 ### Mouse Buttons
