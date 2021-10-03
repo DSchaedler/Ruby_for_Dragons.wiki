@@ -4,21 +4,6 @@
 
 ## Keyboard
 
-### Control Keys
-`alt` - Alt / ⌥ Option   
-`meta` - ⊞ Win / ⌘  
-`control` - Ctrl  
-`shift` - Shift  
-`backspace` - Backspace  
-`delete` - Del  
-`escape` - Esc  
-`left` - ←  
-`right` - →  
-`up` - ↑  
-`down` - ↓  
-`pageup` - Page Up  
-`pagedown` - Page Down  
-
 ### Character Keys
 `exclamation_point` - \!  
 `zero` - 0  
@@ -94,6 +79,21 @@
 `section_sign` - §  
 `ordinal_indicator` - º  
 
+### Control Keys
+`alt` - Alt / ⌥ Option   
+`meta` - ⊞ Win / ⌘  
+`control` - Ctrl  
+`shift` - Shift  
+`backspace` - Backspace  
+`delete` - Del  
+`escape` - Esc  
+`left` - ←  
+`right` - →  
+`up` - ↑  
+`down` - ↓  
+`pageup` - Page Up  
+`pagedown` - Page Down  
+
 ### Special Keys
 `left_right` - Returns `-1` for `left`, `1` for `right`, or `0` for neither.  
 `up_down` - Returns `-1` for `down`, `1` for `up`, or `0` for neither.  
@@ -105,55 +105,33 @@
 ## Mouse
 
 ### Mouse Buttons
-`args.inputs.mouse.bits`
-
-`args.inputs.mouse.button_left`
-
-`args.inputs.mouse.button_middle`
-
-`args.inputs.mouse.button_right`
-
-`args.inputs.mouse.click`
-
-`args.inputs.mouse.click.inside_circle? [circle_center_x, circle_center_y], radius`
-
-`args.inputs.mouse.click.inside_rect? [x, y, width, height]`
-
-`args.inputs.mouse.down`
-
-`args.inputs.mouse.down.inside_circle? [circle_center_x, circle_center_y], radius`
-
-`args.inputs.mouse.down.inside_rect? [x, y, width, height]`
-
-`args.inputs.mouse.previous_click`
-
-`args.inputs.mouse.previous_click.inside_circle? [circle_center_x, circle_center_y], radius`
-
-`args.inputs.mouse.previous_click.inside_rect? [x, y, width, height]`
-
-`args.inputs.mouse.up`
-
-`args.inputs.mouse.up.inside_circle? [circle_center_x, circle_center_y], radius`
-
-`args.inputs.mouse.up.inside_rect? [x, y, width, height]`
-
-`args.inputs.mouse.wheel`
-
-`args.inputs.mouse.wheel.x`
-
-`args.inputs.mouse.wheel.y`
+`args.inputs.mouse.bits`  
+`args.inputs.mouse.button_left`  
+`args.inputs.mouse.button_middle`  
+`args.inputs.mouse.button_right`  
+`args.inputs.mouse.click`  
+`args.inputs.mouse.click.inside_circle? [circle_center_x, circle_center_y], radius`  
+`args.inputs.mouse.click.inside_rect? [x, y, width, height]`  
+`args.inputs.mouse.down`  
+`args.inputs.mouse.down.inside_circle? [circle_center_x, circle_center_y] radius`  
+`args.inputs.mouse.down.inside_rect? [x, y, width, height]`  
+`args.inputs.mouse.previous_click`  
+`args.inputs.mouse.previous_click.inside_circle? [circle_center_x, circle_center_y], radius`  
+`args.inputs.mouse.previous_click.inside_rect? [x, y, width, height]`  
+`args.inputs.mouse.up`  
+`args.inputs.mouse.up.inside_circle? [circle_center_x, circle_center_y], radius`  
+`args.inputs.mouse.up.inside_rect? [x, y, width, height]`  
+`args.inputs.mouse.wheel`  
+`args.inputs.mouse.wheel.x`  
+`args.inputs.mouse.wheel.y`  
 
 ### Mouse Location
 
-`args.inputs.mouse.inside_circle? [circle_center_x, circle_center_y], radius`
-
-`args.inputs.mouse.inside_rect? [x, y, width, height]`
-
-`args.inputs.mouse.moved`
-
-`args.inputs.mouse.x`
-
-`args.inputs.mouse.y`
+`args.inputs.mouse.inside_circle? [circle_center_x, circle_center_y], radius`  
+`args.inputs.mouse.inside_rect? [x, y, width, height]`  
+`args.inputs.mouse.moved`  
+`args.inputs.mouse.x`  
+`args.inputs.mouse.y`  
 
 [Back to Top](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/DragonRuby-API-Documentation)
 
