@@ -1,4 +1,5 @@
 # Bouncing Box
+_By Dee Schaedler_  
 [Live Demo](https://deeschaedler.itch.io/border-bounce)
 ```ruby
 def tick(args)
