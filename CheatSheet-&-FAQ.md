@@ -1,6 +1,7 @@
 _By Pineapple_
 
-***
+DragonRuby Starters
+-------------
 
 - Ruby is strongly-typed (not stringly-typed, like JavaScript), but you don't need to explicitly state a type
 - You can use `.class` to find out what type you actually have
