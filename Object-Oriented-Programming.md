@@ -69,7 +69,7 @@ attr_rect will fill in the universals plus the Solid and Border attrs. In
 addition, there is an attr_gtk that will offer access to args using the
 method signature described at
 
-[https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/ a1b8552ae442d1fa22df1e569652eb99750dcebf/dragon/attr_gtk.rb](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/ a1b8552ae442d1fa22df1e569652eb99750dcebf/dragon/attr_gtk.rb)
+[https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/a1b8552ae442d1fa22df1e569652eb99750dcebf/dragon/attr_gtk.rb](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/a1b8552ae442d1fa22df1e569652eb99750dcebf/dragon/attr_gtk.rb)
 
 All of these are declared like attr_accessor, that is, preferably near the top
 of your class declaration. Unlike attr_accessor, they take no arguments.
