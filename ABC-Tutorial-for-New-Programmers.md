@@ -4,6 +4,14 @@ This tutorial assumes that you have never programmed before. If you have program
 
 This tutorial does not assume that you are dumb, or don't know how to use computers. It uses adult language, and ways of explaining things. However, most people who want to start programming have never used the more difficult parts of their computer, and this tutorial tries to compensate for that. 
 
+**Table of Contents**
+* [Step 0 - Install the Egine](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/ABC-Tutorial-for-New-Programmers/_edit#step-0---install-the-engine)
+* [Step 1 - Understanding the Sample Code](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/ABC-Tutorial-for-New-Programmers/_edit#step-1---understanding-the-sample-code)
+* [Step 2 - Hello World](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/ABC-Tutorial-for-New-Programmers/_edit#step-2---hello-world)
+  * [Step 2.5 - What about the other numbers?](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/ABC-Tutorial-for-New-Programmers/_edit#step-25---what-about-the-other-numbers)
+* [Step 3 - Putting a square on the screen](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/ABC-Tutorial-for-New-Programmers/_edit#step-3---putting-a-square-on-the-screen)
+* [Intermission - Code Editors](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/ABC-Tutorial-for-New-Programmers/_edit#intermission---code-editors)
+
 # Step 0 - Install the Engine
 You've come across DragonRuby somehow, and you have a desire to make a game. DragonRuby is a great choice for making games! It is lightweight, easy to iterate ideas in, and has an affectionate community.
 
