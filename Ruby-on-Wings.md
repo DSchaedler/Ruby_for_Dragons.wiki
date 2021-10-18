@@ -447,7 +447,7 @@ false && true && true && true
 
 # true
 
-(2 >= 5) | (true != false)
+(2 >= 5) || (true != false)
 
 # true
 
