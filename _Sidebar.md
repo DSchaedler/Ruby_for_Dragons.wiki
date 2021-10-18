@@ -1,1 +1,0 @@
-[Official Docs](http://docs.dragonruby.org/)
