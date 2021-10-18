@@ -1,6 +1,6 @@
 Welcome to the Ruby for Dragons wiki!
 
-If you don't have any programming experience, we suggest you start on the ABC Tutorial for Beginners.
+If you don't have any programming experience, we suggest you start on the [ABC Tutorial for New Programmers](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/ABC-Tutorial-for-New-Programmers).
 
 If you have programming experience, we recommend you start with the [Ruby on Wings](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/Ruby-on-Wings) page. Even if you've used Ruby before, reading this page will help you understand how to use it with DragonRuby.
 
