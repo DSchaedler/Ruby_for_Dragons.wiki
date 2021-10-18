@@ -1,6 +1,8 @@
 Welcome to the Ruby for Dragons wiki!
 
-We recommend you start with the [Ruby on Wings](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/Ruby-on-Wings) page to get a beginner's understanding.
+If you don't have any programming experience, we suggest you start on the ABC Tutorial for Beginners.
+
+If you have programming experience, we recommend you start with the [Ruby on Wings](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/Ruby-on-Wings) page. Even if you've used Ruby before, reading this page will help you understand how to use it with DragonRuby.
 
 **The official documentation for DragonRuby is at http://docs.dragonruby.org**  
 Join the community discord for more help: [http://discord.dragonruby.org/](http://discord.dragonruby.org/) (It's where most of this information is from).
