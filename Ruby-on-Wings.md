@@ -395,23 +395,23 @@ puts "We\nare\neach\non\nnew\nlines."
   whether it be "1", "bob", "true"... whatever. This seems a strange point to bring up, but it will be
   very important when controlling logical flow in a loop or if statement.
   While we have a full range of logical operations we can perform, such as bit-shifting, the most
-  important early operations to understand are "and / &" and "or / |". I'll be using the symbols in
+  important early operations to understand are "and / &&" and "or / ||". I'll be using the symbols in
   the examples, but the words (almost) work the same.
 
 ```rb
-true & true
+true && true
 
 # true
 
-true | false
+true || false
 
 # true
 
-true & false
+true && false
 
 # false
 
-false | false
+false || false
 
 # false
 ```
@@ -421,11 +421,11 @@ false | false
   everything. For example:
 
 ```rb
-true | false | true | false
+true || false || true || false
 
 # true at the first value, remaining three are ignored.
 
-false & true & true & true
+false && true && true && true
 
 # false at the first value, remaining three are ignored.
 ```
