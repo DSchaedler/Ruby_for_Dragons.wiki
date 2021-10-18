@@ -85,7 +85,7 @@ To Review:
 - Anything that is on the screen gets cleared, and then replaced 60 times each second, whenever `tick` starts again from the top.
 
 # Step 2 - Hello World
-We're finally going to edit the text that's in the notepad window. Go ahead and remove everything that's there. Just trust me, we're going to put stuff back. Typing everything out the long way, instead of copying and pasting. It will give you much needed practice and understanding.
+We're finally going to edit the text that's in the notepad window. Go ahead and remove everything that's there. Just trust me, we're going to put stuff back. Type everything out the long way, instead of copying and pasting. It will give you much needed practice and understanding.
 
 Lets start with a basic template. Once your notepad screen is empty, type this in.
 
