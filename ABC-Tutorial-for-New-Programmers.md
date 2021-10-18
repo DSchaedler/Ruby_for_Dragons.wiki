@@ -258,7 +258,7 @@ Next, We'll show all of the different kinds of things DragonRuby can put on scre
 # Intermission - Code Editors
 Notepad has been fine until this point, but it's annoying sometimes, doesn't help us any, and will cause formatting problems in the future. We suggest you download a different code editor. 
 
-A one that's friendly to beginners is [Notepad Plus Plus](https://notepad-plus-plus.org/downloads/). Click the release at the top of the linked page, then click the green download button. It will install the same way as any other program. Just follow the prompts until it says that installation is complete. 
+One that's friendly to beginners is [Notepad Plus Plus](https://notepad-plus-plus.org/downloads/). Click the release at the top of the linked page, then click the green download button. It will install the same way as any other program. Just follow the prompts until it says that installation is complete. 
 
 From there, you can right click the `main.rb` file, and select "Edit with Notepad++", or select "Open With, choose another app, more apps". Find and pick Notepad ++, click the checkmark to always use this app to open .rb files, and click ok. From now on, you can double click `main.rb` to open it, and it will open in Notepad++.
 
