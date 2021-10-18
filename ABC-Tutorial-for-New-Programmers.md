@@ -105,7 +105,7 @@ def tick args
 end
 ```
 
-Be sure to put 2 spaces before the line we're adding. This helps us keep the code organized and remind us that it runs inside of the `tick` block.
+Be sure to put 2 spaces before the line we're adding. This helps us keep the code organized and reminds us that it runs inside of the `tick` block.
 
 If you save the notepad file now, you should see the text "Hello World" appear on the DragonRuby screen, near the center. Let's break down each part of the line we added.
 
