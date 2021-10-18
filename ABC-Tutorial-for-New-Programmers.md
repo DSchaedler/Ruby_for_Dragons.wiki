@@ -120,7 +120,7 @@ The first number, `640`, is the horizontal position of the label. Imagine the Dr
 
 The second number, `360`, is the vertical position of the label; It is halfway up the screen height vertically.
 
-The last part, `Hello World!', is the text we want to put on screen. We signal to DragonRuby that it is text by putting single quote marks ( ' ) on either side of it. Anything inside of the quote marks will be treated as text, and all of it together is called a "string".
+The last part, `'Hello World!'`, is the text we want to put on screen. We signal to DragonRuby that it is text by putting single quote marks ( ' ) on either side of it. Anything inside of the quote marks will be treated as text, and all of it together is called a "string".
 
 The last part, the `]` symbol, is telling DragonRuby that we're done with our list.
 
