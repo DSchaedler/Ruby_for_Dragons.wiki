@@ -147,4 +147,125 @@ Next, we'll explore how to get a square onto the screen.
 
 ***
 
+# Step 2.5 - What about the other numbers?
+If you are paying attention, you may have noticed that the "Hello World!" code in the default sample looks like this
+
+`args.outputs.labels  << [640, 500, 'Hello World!', 5, 1]`
+
+while ours looks like this
+
+`args.outputs.labels << [640, 360, 'Hello World']`
+
+So what are those two extra numbers at the end of the sample code?
+
+The first number is the text size. Increasing this number will make the text on screen bigger. The second number is the "Alignment Enumerator". This is a special number, and can be `0`, `1`, or `2`. When it is 0, the text starts writing at the point specified by the first two numbers, and continues to the right. When it is 1, the text centers its location on the point you specify, and when it is 2, the end of the text lines up with the point.
+
+You can add these parts to the code we wrote earlier, to look like this:
+
+```
+def tick args
+  args.outputs.labels << [640, 360, 'Hello World', 5, 1]
+end
+```
+
+When you save, you should notice the text get bigger, and it is in the center of the screen better.
+
+We didn't include these numbers earlier because they are optional. You only have to provide the horizontal position, vertical position, and text to draw a label, but there are other options you can add on to the end. They have to be added in the correct order, so you can't skip any.
+
+***
+
+# Step 3 - Putting a square on the screen
+Text on the screen is nice, but lets make some more standard gameplay elements. Edit the code that we have to move the text out of the way.
+
+```
+def tick args
+  args.outputs.labels << [10, 30, 'Hello World', 1, 0]
+end
+```
+
+When you save, this will move the text to a small label in the bottom corner of the screen, giving us space to work. Now, we'll add what's called a `solid`. We do this in a similar way that we added a label.
+
+```
+def tick args
+  args.outputs.labels << [10, 30, 'Hello World', 1, 0]
+
+  args.outputs.solids << [640, 360, 20, 20]
+end
+```
+
+Once this code is saved, we'll still have the small text in the corner, but a small black box has been added to the center of the screen. It is defined by an array, the same way the string was, but with different conditions. We also send it to `args.outputs.solids` instead of `args.outputs.labels`. Sending it to a different location tells DragonRuby that we want something different, and so it expects different values to be in the array.
+
+The first value is the horizontal position, same as the label. The second value is the vertical position, again, the same as the label. The third value is the width of the box, and the fourth value of the array is the height of the box.
+
+Try adjusting the values of the `solid` to see what they do. Move it around the screen and adjust it's width and height.
+
+A black box and black text isn't very interesting though. Lets add some optional conditions to the `solid`
+
+```
+def tick args
+  args.outputs.labels << [10, 30, 'Hello World', 1, 0]
+
+  args.outputs.solids << [640, 360, 20, 20, 200, 100, 50]
+end
+```
+
+Once saved, the `solid` is now an orange-red color. The conditions that we added control the color of the solid. The first one is the amount of red in the color, the second one is the amount of green, and the third one is the amount of blue. We can add another condition to make the box slightly transparent.
+
+```
+def tick args
+  args.outputs.labels << [10, 30, 'Hello World', 1, 0]
+
+  args.outputs.solids << [640, 360, 20, 20, 200, 100, 50, 127]
+end
+```
+
+It's not just `solids` that can have their color changed. Let's add some conditions to the label to make it a nice turquoise color.
+
+```
+def tick args
+  args.outputs.labels << [10, 30, 'Hello World', 1, 0, 0, 127, 127, 255]
+
+  args.outputs.solids << [640, 360, 20, 20, 200, 100, 50, 127]
+end
+```
+
+The minimum for the color and transparency values is 0. The maximum is 255. White is all three color values set to 255, and black is all three set to 0. Black is the default color for output elements.
+
+***
+
+To Review:
+- We can ask DragonRuby to put a square on the screen similarly to a label, but using `args.outputs.solids`
+- Solids are made of arrays that look like `[x_position, y_position, width, height]`
+- Most output types have optional arguments, like size, alignment or color values that can be provided.
+- Colors are defined by providing an amount of red, green, and blue to mix together.
+- Output elements can be made to be slightly transparent.
+- The minimum for a color or tranparency value is 0. The maximum is 255.
+- White is the color values `[255, 255, 255, 255]`. Black is the color values `[0, 0, 0, 255]`.
+- Black is the default color value for DragonRuby.
+
+Next, We'll show all of the different kinds of things DragonRuby can put on screen.
+
+***
+
+# Intermission - Code Editors
+Notepad has been fine until this point, but it's annoying sometimes, doesn't help us any, and will cause formatting problems in the future. We suggest you download a different code editor. 
+
+A one that's friendly to beginners is [Notepad Plus Plus](https://notepad-plus-plus.org/downloads/). Click the release at the top of the linked page, then click the green download button. It will install the same way as any other program. Just follow the prompts until it says that installation is complete. 
+
+From there, you can right click the `main.rb` file, and select "Edit with Notepad++", or select "Open With, choose another app, more apps". Find and pick Notepad ++, click the checkmark to always use this app to open .rb files, and click ok. From now on, you can double click `main.rb` to open it, and it will open in Notepad++.
+
+Notepad++ will detect that we are programming in Ruby, and will highlight certain parts of the code, like `def`, `end`, and the values in the arrays. From now on, code on this tutorial will have similar highlighting. The colors will be different, but having code highlighting helps to understand what parts of the code are control words, names, numbers, strings, etc.
+
+This is how the code highlighting will look for the rest of this tutorial.
+
+```ruby
+def tick args
+  args.outputs.labels << [10, 30, 'Hello World', 1, 0, 0, 127, 127, 255]
+
+  args.outputs.solids << [640, 360, 20, 20, 200, 100, 50, 127]
+end
+```
+
+***
+
 To be Continued...
