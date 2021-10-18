@@ -4,6 +4,8 @@ This tutorial assumes that you have never programmed before. If you have program
 
 This tutorial does not assume that you are dumb, or don't know how to use computers. It uses adult language, and ways of explaining things. However, most people who want to start programming have never used the more difficult parts of their computer, and this tutorial tries to compensate for that. 
 
+If at any point, something happens that I don't describe in the tutorial, or if it seems like something breaks, don't panic. I'll always include the full code at regular intervals. Compare what you have written to what I provide and try to spot the difference. Common culprits are missing commas, missing `]` brackets, or just spelling something incorrectly.
+
 ## Table of Contents
 * [Step 0 - Install the Egine](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/ABC-Tutorial-for-New-Programmers#step-0---install-the-engine)
 * [Step 1 - Understanding the Sample Code](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/ABC-Tutorial-for-New-Programmers#step-1---understanding-the-sample-code)
