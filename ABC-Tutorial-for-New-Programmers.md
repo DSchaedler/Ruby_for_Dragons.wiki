@@ -6,6 +6,10 @@ This tutorial does not assume that you are dumb, or don't know how to use comput
 
 If at any point, something happens that I don't describe in the tutorial, or if it seems like something breaks, don't panic. I'll always include the full code at regular intervals. Compare what you have written to what I provide and try to spot the difference. Common culprits are missing commas, missing `]` brackets, or just spelling something incorrectly.
 
+I encourage you to take this tutorial in multiple sections, and across multiple sessions. If you've never programmed before, there's a lot of information here to digest. Take the time to understand what new information is there, and play with the code until you understand what it's doing. You can't break anything permanently in DragonRuby, and if you're code gets completely messed up, copy it back in from here.
+
+You've got this!
+
 ## Table of Contents
 * [Step 0 - Install the Egine](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/ABC-Tutorial-for-New-Programmers#step-0---install-the-engine)
 * [Step 1 - Understanding the Sample Code](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/ABC-Tutorial-for-New-Programmers#step-1---understanding-the-sample-code)
