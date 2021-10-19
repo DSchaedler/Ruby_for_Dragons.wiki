@@ -13,6 +13,7 @@ If at any point, something happens that I don't describe in the tutorial, or if 
   * [Step 2.5 - What about the other numbers?](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/ABC-Tutorial-for-New-Programmers#step-25---what-about-the-other-numbers)
 * [Step 3 - Putting a square on the screen](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/ABC-Tutorial-for-New-Programmers#step-3---putting-a-square-on-the-screen)
 * [Intermission - Code Editors](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/ABC-Tutorial-for-New-Programmers#intermission---code-editors)
+* [Step 4 - Our visual toolbox](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/ABC-Tutorial-for-New-Programmers#step-4---our-visual-toolbox)
 
 # Step 0 - Install the Engine
 You've come across DragonRuby somehow, and you have a desire to make a game. DragonRuby is a great choice for making games! It is lightweight, easy to iterate ideas in, and has an affectionate community.
@@ -275,6 +276,77 @@ def tick args
   args.outputs.solids << [640, 360, 20, 20, 200, 100, 50, 127]
 end
 ```
+
+***
+
+# Step 4 - Our visual toolbox
+The first thing I'm going to do in order to compare all of the different output types is remove all of the optional arguments, and move the existing elements to a more visible location.
+
+```ruby
+def tick args
+  args.outputs.labels << [50, 500, 'Hello World']
+
+  args.outputs.solids << [200, 500, 20, 20]
+end
+```
+
+Now, when we save the file, both elements should be in the upper left corner of the screen, and both are black. Let's add a new element, called a `border`.
+
+```ruby
+def tick args
+  args.outputs.labels << [50, 500, 'Hello World']
+
+  args.outputs.solids << [200, 500, 20, 20]
+
+  args.outputs.borders << [250, 500, 20, 20]
+end
+```
+
+This element appears as a black square, but unlike a `solid` this one is hollow, with just a thin border. It uses the same set of numbers as a `solid`
+
+Next we'll add a `line`.
+
+```ruby
+def tick args
+  args.outputs.labels << [50, 500, 'Hello World']
+
+  args.outputs.solids << [200, 500, 20, 20]
+
+  args.outputs.borders << [250, 500, 20, 20]
+  
+  args.outputs.lines << [300, 500, 350, 450]
+end
+```
+
+This element just draws a thin line from one point to another. The first two numbers are the x and y location of the first point, and the second two numbers are the x and y location of the second point.
+
+Finally, we'll add a `srpite`.
+
+```ruby
+def tick args
+  args.outputs.labels << [50, 500, 'Hello World']
+
+  args.outputs.solids << [200, 500, 20, 20]
+
+  args.outputs.borders << [250, 500, 20, 20]
+  
+  args.outputs.lines << [300, 500, 350, 450]
+  
+  args.outputs.sprites << [400, 300, 100, 100, 'sprites/misc/dragon-0.png']
+end
+```
+
+When you save, there should now be a picture of a dragon on the screen.
+
+Sprites are arguably the most powerful kind of element we can ask DragonRuby to draw. The first four parameters in the array are the same ones used in the `solid` and `border`. The last parameter is the location of the `.png` file we want to load. DragonRuby only accepts `.png` image files.
+
+DragonRuby starts looking for files in the folder `dragonruby-windows-amd64/mygame`. If you look, inside of the `mygame` folder, there is a folder called `sprites`. Inside of the `sprites` folder is a folder called `misc`. and inside of the `misc` folder, is an image file called `dragon-0.png`.
+
+We call the location of the image file it's path, and it's full path is `sprites/misc/dragon-0.png`. We pass this as a string in the array, which is why it is surrounded by single qoutes.
+
+Just like with the solids, borders, and other screen elements, we can move sprites around on the screen. Try changing the location and size numbers for the sprite to see how they are reflected. Also, try changing the path to be a different file in the `sprites` folder. It should load a new image in place of the dragon once you save.
+
+
 
 ***
 
