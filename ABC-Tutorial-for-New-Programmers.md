@@ -14,6 +14,7 @@ If at any point, something happens that I don't describe in the tutorial, or if 
 * [Step 3 - Putting a square on the screen](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/ABC-Tutorial-for-New-Programmers#step-3---putting-a-square-on-the-screen)
 * [Intermission - Code Editors](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/ABC-Tutorial-for-New-Programmers#intermission---code-editors)
 * [Step 4 - Our visual toolbox](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/ABC-Tutorial-for-New-Programmers#step-4---our-visual-toolbox)
+* [Step 5 - Variables](https://github.com/DSchaedler/Ruby_for_Dragons/wiki/ABC-Tutorial-for-New-Programmers#step-5---variables)
 
 # Step 0 - Install the Engine
 You've come across DragonRuby somehow, and you have a desire to make a game. DragonRuby is a great choice for making games! It is lightweight, easy to iterate ideas in, and has an affectionate community.
@@ -342,11 +343,111 @@ Sprites are arguably the most powerful kind of element we can ask DragonRuby to 
 
 DragonRuby starts looking for files in the folder `dragonruby-windows-amd64/mygame`. If you look, inside of the `mygame` folder, there is a folder called `sprites`. Inside of the `sprites` folder is a folder called `misc`. and inside of the `misc` folder, is an image file called `dragon-0.png`.
 
-We call the location of the image file it's path, and it's full path is `sprites/misc/dragon-0.png`. We pass this as a string in the array, which is why it is surrounded by single qoutes.
+We call the location of the image file it's path, and it's full path is `sprites/misc/dragon-0.png`. We pass this as a string in the array, which is why it is surrounded by single quotes.
 
 Just like with the solids, borders, and other screen elements, we can move sprites around on the screen. Try changing the location and size numbers for the sprite to see how they are reflected. Also, try changing the path to be a different file in the `sprites` folder. It should load a new image in place of the dragon once you save.
 
+***
 
+To Review:
+- We can draw `label`s, `solid`s, `border`s, `line`s, and `sprite`s.
+- Sprites draw a pre-made image onto the screen.
+- We can re-size sprites to stretch them bigger or smaller.
+- DragonRuby starts looking for files inside of the `mygame`folder.
+- Sprites can only be `.png` files.
+- The location of a file is called it's path, and is passed as a `string`.
+
+***
+
+# Step 5 - Variables
+
+`Variables` are a type of container that we can use to hold information. In order to make a `variable`, we first have to pick a name. A `variable`'s name should describe what it is going to be used for.
+
+First, let's clean up our code so that only the `sprite` is left on screen.
+
+```ruby
+def tick args
+  args.outputs.sprites << [400, 300, 100, 100, 'sprites/misc/dragon-0.png']
+end
+```
+
+Now, let's create some of these variables. To create them, we just use their name, and use the `equals sign` to fill the container with a value.
+
+```ruby
+def tick args
+
+  x_position = 400
+  
+  y_position = 300
+  
+  width = 100
+  
+  height = 100
+
+  args.outputs.sprites << [400, 300, 100, 100, 'sprites/misc/dragon-0.png']
+end
+```
+
+Notice that I set each variable to be the same number as one of the numbers in the sprite array. We can replace the numbers in the sprite array with the variable name to use the number that is stored in the variable.
+
+```ruby
+def tick args
+
+  x_position = 400
+  
+  y_position = 300
+  
+  width = 100
+  
+  height = 100
+
+  args.outputs.sprites << [x_position, y_position, width, height, 'sprites/misc/dragon-0.png']
+end
+```
+
+If done correctly, the dragon should still be on the screen, exactly where it was before; But now, if you change the value of the variable and save, the dragon will move to the variable's new value.
+
+Variables can also be set to the value of other variables, or of math operations. Try these two replacements for the line `height = 100`.
+
+`height = width`
+
+`height = width * 2`
+
+In the example above, `*` is being used to multiply `width` by `2`. Other math operators are more straightforward.
+
+`+` - Addition
+
+`-` - Subtraction
+
+`*` - Multiplication
+
+`/` - Division
+
+We can also set the image path to a variable. Remember that `args.outputs.sprites` is still expecting to receive the right kind of information, in the right order, so we have to be careful how things are set and which order they are placed in the array.
+
+```ruby
+def tick args
+  x_position = 400
+  y_position = 300
+  width = 100
+  height = 100
+
+  path = 'sprites/misc/dragon-0.png'
+
+  args.outputs.sprites << [x_position, y_position, width, height, path]
+end
+```
+
+***
+
+To Review:
+- Variables are containers that hold information.
+- Variables are defined by setting their name equal to some information (`height = 20`).
+- Variables can be used in other places in the code, in place of the information they hold.
+- Variables can be set equal to other variables.
+- Variables can be set equal to math operations.
+- Variables can be used in math operations.
+- The basic math operations are `+`, `-`, `*`, `/`.
 
 ***
 
