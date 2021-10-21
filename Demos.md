@@ -52,7 +52,6 @@ end
 _By Dee Schaedler_
 ```ruby
 def tick(args)
-  args.state.init ||= false
   initialize(args)
 
   args.outputs.sprites << {x: 0, y: 0, w: 1280, h: 720, path: :layer_0}
@@ -61,17 +60,15 @@ def tick(args)
 end
 
 def initialize(args)
-  args.state.init = true
-
-  args.outputs[:layer_0].solids << { x: 540, y: 260, w: 200, h: 200,
+  args.render_target(:layer_0).solids << { x: 540, y: 260, w: 200, h: 200,
                                      r: 255, g: 0, b: 0,
                                      primitive_marker: :solid }
 
-  args.outputs[:layer_1].solids << { x: 490, y: 210, w: 200, h: 200,
+  args.render_target(:layer_1).solids << { x: 490, y: 210, w: 200, h: 200,
                                      r: 0, g: 255, b: 0,
                                      primitive_marker: :solid }
 
-  args.outputs[:layer_2].solids << { x: 590, y: 310, w: 200, h: 200,
+  args.render_target(:layer_2).solids << { x: 590, y: 310, w: 200, h: 200,
                                      r: 0, g: 0, b: 255,
                                      primitive_marker: :solid }
 end
