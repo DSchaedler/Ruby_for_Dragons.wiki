@@ -1,3 +1,5 @@
+Entries are sorted alphabetically by category.
+
 # Games
 
 # Demos
