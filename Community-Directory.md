@@ -4,7 +4,10 @@ Entries are sorted alphabetically by category.
 
 # Demos
 DragonRuby-Game-Of-Life | Elerphore | https://github.com/Elerphore/DragonRuby-Game-Of-Life  
+Performance Comparison | Amir Rajan | https://www.youtube.com/watch?v=UuY7CWdvyWM  
 SelfEditor | Kota | https://kotaonitch.itch.io/selfeditor  
+The Keeper (Tech Demo) | Amir Rajan | https://www.youtube.com/watch?v=SigxxNUCxOw  
+VR Demo | Amir Rajan | https://www.youtube.com/watch?v=S-baJwEjUsk
 
 # Jam Entries
 DragonRuby Collection on Itch - https://itch.io/c/1043933/dragonruby  
