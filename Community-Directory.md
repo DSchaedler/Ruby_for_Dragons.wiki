@@ -14,7 +14,7 @@ TeenyTiny Game Jam 2021 - https://itch.io/jam/teenytiny-dragonruby-minigamejam-2
 # Tutorials
 
 # Libraries
-Dinraal (Shapes and Geometry) | Dee | https://github.com/DSchaedler/dinraal
+Dinraal (Shapes and Geometry) | Dee | https://github.com/DSchaedler/dinraal  
 DragonRuby-Textboxes | Islacrusez | https://github.com/Islacrusez/DragonRuby-Textboxes  
 Hoard (Serialization) | kfischer_okarin | https://github.com/kfischer-okarin/hoard  
 
