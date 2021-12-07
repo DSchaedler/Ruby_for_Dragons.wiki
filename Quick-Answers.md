@@ -30,3 +30,17 @@ http://docs.dragonruby.org/#--docs---array#map-
 
 ### Hash Format
 http://docs.dragonruby.org/#---rendering-a-sprite-using-a-hash  
+
+## Special Features
+
+### Z Levels
+https://github.com/DSchaedler/Ruby_for_Dragons/wiki/Demos#z-height
+
+### Random Number in Range
+https://github.com/DSchaedler/Ruby_for_Dragons/wiki/Code-Blocks#random-integer-in-range
+
+### Border Detection
+https://github.com/DSchaedler/Ruby_for_Dragons/wiki/Demos#bouncing-box
+
+### Object Oriented Programming
+https://github.com/DSchaedler/Ruby_for_Dragons/wiki/Object-Oriented-Programming
