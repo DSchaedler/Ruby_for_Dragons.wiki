@@ -1,11 +1,27 @@
 # Games
 
 # Demos
+DragonRuby-Game-Of-Life | Elerphore | https://github.com/Elerphore/DragonRuby-Game-Of-Life  
+SelfEditor | Kota | https://kotaonitch.itch.io/selfeditor  
+
+# Jam Entries
+DragonRuby Collection on Itch - https://itch.io/c/1043933/dragonruby  
+
+DragonRuby Classics Jam: Gauntlet Edition - https://itch.io/jam/dragonruby-classics-jam-gauntlet-edition/entries  
+TeenyTiny Game Jam 2020 - https://itch.io/jam/teenytiny-dragonruby-minigamejam-2020/entries  
+TeenyTiny Game Jam 2021 - https://itch.io/jam/teenytiny-dragonruby-minigamejam-2021/entries  
 
 # Tutorials
 
 # Libraries
+DragonRuby-Textboxes | Islacrusez | https://github.com/Islacrusez/DragonRuby-Textboxes  
+Hoard (Serialization) | kfischer_okarin | https://github.com/kfischer-okarin/hoard  
 
 # Utilities
+Smaug (Package Manager) | Idk | https://smaug.dev/  
 
 # Code Snippets
+9-Slice Sprite Generator | Magi | https://gist.github.com/thedarkmagi/c2effb2cb157e765c75b7766148df532  
+
+# Other Resources
+Kota's DragonRuby Resources | Kota | https://github.com/kotaongit/dragonruby-resources
