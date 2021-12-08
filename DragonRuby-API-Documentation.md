@@ -1,4 +1,12 @@
 # Inputs
+`http_requests` - Array of HTTP GET and POST requests received. Array Items are instances of a `request` class with the following attributes
+* Attributes
+  * `.method` - `GET` or `POST`
+  * `.uri`- Subdirectory of Top Level Domain
+  * `.headers` - A hash of HTTP headers for this request
+* Methods
+  * `.respond`
+  * `.reject`
 
 ## Controller
 
