@@ -1,6 +1,7 @@
 # GTK
 `http_get` - Creates `GET` request. Takes arguments `url`, `extra_headers = {}`.  
-`http_post` - Creates `POST` request. Takes arguments `url`, `form_fields = {}`, `extra_headers = {}`.
+`http_post` - Creates `POST` request. Takes arguments `url`, `form_fields = {}`, `extra_headers = {}`.  
+`start_server!` - Launches the embedded HTTP server. Takes arguments `port: [Integer]`, and `enable_in_prod: [Boolean]`
 
 # Inputs
 `http_requests` - Array of HTTP `GET` and `POST` requests received. Array Items are instances of a `request` class with the following attributes:
