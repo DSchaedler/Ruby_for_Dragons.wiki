@@ -25,7 +25,9 @@ DragonRuby-Textboxes | Islacrusez | https://github.com/Islacrusez/DragonRuby-Tex
 Hoard (Serialization) | kfischer_okarin | https://github.com/kfischer-okarin/hoard  
 
 # Utilities
+DragonRuby .gitignore | Dee | https://gist.github.com/DSchaedler/8848fd6ae5bc03d46ab4775b9b359b93  
 Smaug (Package Manager) | Idk | https://smaug.dev/  
+Smaug .gitignore | Dee | https://gist.github.com/DSchaedler/177a13f5cba63bfea30b7e2c3873a44b  
 
 # Code Snippets
 9-Slice Sprite Generator | Magi | https://gist.github.com/thedarkmagi/c2effb2cb157e765c75b7766148df532  
