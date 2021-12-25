@@ -1,4 +1,6 @@
 # GTK
+`notify!` - Creates a toast notification. Takes arguments `string`.  
+## Network
 `http_get` - Creates `GET` request. Takes arguments `url`, `extra_headers = {}`.  
 `http_post` - Creates `POST` request. Takes arguments `url`, `form_fields = {}`, `extra_headers = {}`.  
 `start_server!` - Launches the embedded HTTP server. Takes arguments `port: [Integer]`, and `enable_in_prod: [Boolean]`
