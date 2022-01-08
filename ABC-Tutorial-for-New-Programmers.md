@@ -325,7 +325,7 @@ end
 
 This element just draws a thin line from one point to another. The first two numbers are the x and y location of the first point, and the second two numbers are the x and y location of the second point.
 
-Finally, we'll add a `srpite`.
+Finally, we'll add a `sprite`.
 
 ```ruby
 def tick args
